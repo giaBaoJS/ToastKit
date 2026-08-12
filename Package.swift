@@ -18,12 +18,18 @@ let package = Package(
     targets: [
         .target(
             name: "ToastKit",
-            path: "Sources/ToastKit"
+            path: "Sources/ToastKit",
+            swiftSettings: [
+                .enableUpcomingFeature("IsolatedDefaultValues"),
+            ]
         ),
         .testTarget(
             name: "ToastKitTests",
             dependencies: ["ToastKit"],
-            path: "Tests/ToastKitTests"
+            path: "Tests/ToastKitTests",
+            swiftSettings: [
+                .enableUpcomingFeature("IsolatedDefaultValues"),
+            ]
         ),
     ]
 )

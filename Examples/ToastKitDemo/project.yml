@@ -1,0 +1,26 @@
+name: ToastKitDemo
+options:
+  bundleIdPrefix: com.baonguyen
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  ToastKit:
+    path: ../..
+targets:
+  ToastKitDemo:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    dependencies:
+      - package: ToastKit
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        PRODUCT_BUNDLE_IDENTIFIER: com.baonguyen.ToastKitDemo
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 0.1.0
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"

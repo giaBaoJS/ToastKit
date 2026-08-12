@@ -1,6 +1,7 @@
 # ToastKit
 
 [![CI](https://github.com/giaBaoJS/ToastKit/actions/workflows/ci.yml/badge.svg)](https://github.com/giaBaoJS/ToastKit/actions/workflows/ci.yml)
+[![Documentation](https://img.shields.io/badge/Documentation-DocC-blue.svg)](https://giabaojs.github.io/ToastKit/documentation/toastkit/)
 ![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-orange.svg)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%2016%2B%20%7C%20macOS%2013%2B-blue.svg)
 ![SPM](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)
@@ -110,8 +111,9 @@ Per-toast icon overrides keep the semantic colors but swap the symbol:
 Toast(message: "Added to favorites", style: .success, icon: "star.fill")
 ```
 
-See the DocC catalog (`Sources/ToastKit/ToastKit.docc`) for the full
-*Getting Started* and *Theming* articles.
+See the [hosted DocC documentation](https://giabaojs.github.io/ToastKit/documentation/toastkit/)
+(source: `Sources/ToastKit/ToastKit.docc`) for the full *Getting Started* and
+*Theming* articles.
 
 ## Accessibility
 

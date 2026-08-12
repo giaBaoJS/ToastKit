@@ -7,6 +7,8 @@
 ![SPM](https://img.shields.io/badge/SPM-compatible-brightgreen.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)
 
+<p align="center"><img src="docs/assets/demo.gif" width="320" alt="ToastKit demo — semantic styles, queueing, top/bottom positions and swipe to dismiss" /></p>
+
 A polished, dependency-free SwiftUI toast / snackbar library.
 
 - **Queued presentation** — FIFO queue, one toast at a time, automatic advance.
